@@ -1,0 +1,12 @@
+# Build outputs
+*.3gx
+*.3dsx
+*.elf
+*.smdh
+plugin/Build/
+launcher/build/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/

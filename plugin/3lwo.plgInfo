@@ -1,0 +1,18 @@
+Author: 3DS-LWO Project
+
+Version:
+    Major: 0
+    Minor: 1
+    Revision: 0
+
+Targets:
+
+Title: 3DS-LWO
+
+Compatibility: Console
+
+MemorySize: 5MiB
+
+Summary: Local Wireless Online for 3DS
+
+Description: Intercepts UDS local-wireless calls and redirects them through an internet relay server, enabling online play for local-wireless-only games.
