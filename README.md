@@ -42,7 +42,8 @@ docker run --rm -v "$PWD":/work -w /work pablomk7/libctrpf:0.7.4 make
 
 You can also run `make` directly if libctrpf is installed in `$DEVKITPRO/libctrpf`.
 This gives `plugin/3lwo.3gx`. Built from this repository, it is byte-for-byte identical
-to the NSMB2 plugin in the 2.2 / 2.3 release (SHA-1 `00ea85e4…`).
+to the NSMB2 plugin in the 2.2 / 2.3 release (SHA-1 `00ea85e4…`). The Star Rush plugin in
+the release is an earlier build of the same plugin.
 
 **Launcher:**
 
@@ -58,6 +59,15 @@ somewhere without spaces.
 
 ## License
 
-Copyright (c) 2026 Sonalpt. All rights reserved. The source is published so it can be
-read and checked. It is **not** open source: see [LICENSE.txt](LICENSE.txt) for what is
-and isn't allowed.
+[MIT](LICENSE.txt), Copyright (c) 2026 Sonalpt.
+
+Third-party files keep their own licenses:
+
+- `plugin/Includes/csvc.h`, `launcher/include/csvc.h` and `launcher/source/csvc.s` come from
+  [Luma3DS](https://github.com/LumaTeam/Luma3DS) (via [PKSM](https://github.com/FlagBrew/PKSM)),
+  under the zlib-style license in their headers.
+- `launcher/source/launch.c` is based on [libctru](https://github.com/devkitPro/libctru) (zlib).
+- The plugin links against [CTRPluginFramework](https://gitlab.com/thepixellizeross/ctrpluginframework)
+  (libctrpf) and [libctru](https://github.com/devkitPro/libctru), each under its own license.
+
+The relay server and the network sysmodule are not part of this repository.

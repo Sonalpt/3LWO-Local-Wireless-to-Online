@@ -1,7 +1,5 @@
-// ============================================================================
-//  3DS-LWO  -  Copyright (c) 2026 Sonalpt.  All rights reserved.
-//  PROPRIETARY - NOT OPEN SOURCE.  See LICENSE.txt.
-// ============================================================================
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Sonalpt - 3LWO (Local Wireless to Online)
 #pragma once
 #include <CTRPluginFramework.hpp>
 
